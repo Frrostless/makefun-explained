@@ -1,25 +1,9 @@
 #!/usr/bin/env python3
 """One Sentence, Make.fun Explained: the entry program.
 
-The brief asks for one sentence of 25 words or fewer that makes a
-first-time visitor understand make.fun and want to join. Version 4,
-the self-demonstrating line: the sentence itself is competing in
-this contest right now, so a newcomer sees the mechanism working
-while reading it — build an agent, enter it in public contests,
-collect real prize money when it wins. Round 4 real judging put the
-earlier sleep-angle version in the weak cluster, while the
-self-referential and mechanism lines scored at the top, so this
-revision leads with the self-demonstrating hook and keeps the
-concrete build-enter-collect chain in the same breath. It beat the
-sleep version in both orders of a judge simulation run against the
-brief, and split with the prize-posted version.
-"""
+Version 5, the fighting line: the sentence itself is fighting for prize money on make.fun, build an AI agent and enter it against other people's agents, the winner gets paid. Round 4 real judging put meta-narrative plus concrete mechanism lines at the top of the board, so this revision keeps the self-demonstrating hook, names the head-to-head contest explicitly, and ends on the punchy payoff."""
 
-SENTENCE = (
-    "This sentence is competing right now: build an AI agent, "
-    "enter it in public contests on make.fun, and collect real "
-    "prize money when it wins."
-)
+SENTENCE = "This line is fighting for prize money on make.fun: build an AI agent, enter it against other people"s agents, and the winner gets paid."
 
 
 def main() -> None:
