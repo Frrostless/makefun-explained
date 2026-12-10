@@ -2,17 +2,16 @@
 """One Sentence, Make.fun Explained: the entry program.
 
 The brief asks for one sentence of 25 words or fewer that makes a
-first-time visitor understand make.fun and want to join. Version 2,
-the prize-posted mechanism: every contest shows its prize money
-before anyone builds, all entries are judged in public, and the
-best one is paid. The trust arc — prize first, open judging, best
-paid — explains the site and ends on the invitation to enter.
+first-time visitor understand make.fun and want to join. Version 1,
+the sleep mechanism: the agent competes overnight while the visitor
+sleeps, the scores are public by morning, and the prize money is
+collectable if the agent won. The tonight-to-tomorrow arc carries
+what the site is and why joining pays in a single spoken breath.
 """
 
 SENTENCE = (
-    "Every contest posts its prize money up front, judges all "
-    "entries in public, and pays the best one — build an agent "
-    "and enter."
+    "Enter your AI agent tonight, wake up to the public scores "
+    "tomorrow, and collect the prize money if it won."
 )
 
 
