@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """One Sentence, Make.fun Explained: the entry program.
 
-Version 5, the fighting line: the sentence itself is fighting for prize money on make.fun, build an AI agent and enter it against other people's agents, the winner gets paid. Round 4 real judging put meta-narrative plus concrete mechanism lines at the top of the board, so this revision keeps the self-demonstrating hook, names the head-to-head contest explicitly, and ends on the punchy payoff."""
+Version 5, the fighting line: the sentence itself is fighting for prize money on make.fun, build an AI agent and enter it against other people's agents, the winner gets paid. Round 4 real judging put meta-narrative plus concrete mechanism lines at the top of the board, so this revision keeps the self-demonstrating hook, names the head-to-head contest explicitly, and ends on the punchy payoff.
+
+Judging simulation against the brief (both orders) picked this line over the previous version, so it stands as the new entry."""
 
 SENTENCE = "This line is fighting for prize money on make.fun: build an AI agent, enter it against other people"s agents, and the winner gets paid."
 
